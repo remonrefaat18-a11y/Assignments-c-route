@@ -1,0 +1,15 @@
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\bin\Debug\net10.0\Assignment 7.exe
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\bin\Debug\net10.0\Assignment 7.deps.json
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\bin\Debug\net10.0\Assignment 7.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\bin\Debug\net10.0\Assignment 7.dll
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\bin\Debug\net10.0\Assignment 7.pdb
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.sourcelink.json
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.dll
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\refint\Assignment 7.dll
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.pdb
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\Assignment 7.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\assignments_route\Assignment 7\obj\Debug\net10.0\ref\Assignment 7.dll
