@@ -306,7 +306,6 @@ namespace Assignment_12
             Console.WriteLine("trying removing empty browser History");
             bool trying2 = browserHistory.TryPop(out string resutl2);
             Console.WriteLine(trying2);
-
             #endregion
 
 
