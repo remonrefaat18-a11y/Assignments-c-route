@@ -239,9 +239,73 @@ namespace Assignment_12
             HashSet<int> subset = new HashSet<int> { 1,2};
             Console.WriteLine(subset.IsSubsetOf(a));
 
+            #endregion
 
+            #region Exercise 5: Print Queue Simulator
+            Queue<string> printer = new Queue<string>();
+            printer.Enqueue("Report.pdf");
+            printer.Enqueue("Invoice.pdf");
+            printer.Enqueue("Letter.docx");
+            printer.Enqueue("Resume.pdf");
+            printer.Enqueue("Photo.jpg");
 
+            Console.WriteLine("\n");
+            Console.WriteLine("printing the content of printer");
+            foreach(string print in printer)
+            {
+                Console.WriteLine(print);
+            }
 
+            Console.WriteLine("\n");
+            Console.WriteLine($"printer count is :{printer.Count}");
+
+            Console.WriteLine("\n");
+            Console.WriteLine($"printer peek is :{printer.Peek()}");
+
+            Console.WriteLine("\n");
+            Console.WriteLine("removing the content of printer");
+            for (int i = 0; i < 5; i++)
+            {
+                string removingPrint = printer.Dequeue();
+                Console.WriteLine($"prining :{removingPrint}");
+
+            }
+
+            Console.WriteLine("\n");
+            Console.WriteLine("trying removing empty printer");
+
+            bool trying = printer.TryDequeue(out string result);
+            Console.WriteLine(trying);
+            #endregion
+
+            #region Exercise 6: Browser History (Undo)
+            Stack<string> browserHistory = new Stack<string>();
+            browserHistory.Push("google.com");
+            browserHistory.Push("github.com");
+            browserHistory.Push("stackoverflow.com");
+            browserHistory.Push("youtube.com");
+            browserHistory.Push("claude.ai");
+
+            Console.WriteLine("\n");
+            Console.WriteLine($"Browser History peek is :{browserHistory.Peek()}");
+
+            Console.WriteLine("\n");
+            Console.WriteLine("back 3 times");
+            for (int i = 0; i <3 ; i++)
+            {
+                string leftPage = browserHistory.Pop();
+                Console.WriteLine($"Left Page :{leftPage}");
+            }
+
+            Console.WriteLine("\n");
+            Console.WriteLine($"current page :{browserHistory.Peek()}");
+
+            browserHistory.Clear();
+
+            Console.WriteLine("\n");
+            Console.WriteLine("trying removing empty browser History");
+            bool trying2 = browserHistory.TryPop(out string resutl2);
+            Console.WriteLine(trying2);
 
             #endregion
 
