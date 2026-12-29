@@ -308,7 +308,6 @@ namespace Assignment_12
             Console.WriteLine(trying2);
             #endregion
 
-
         }
     }
 }
